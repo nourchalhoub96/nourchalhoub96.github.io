@@ -55,11 +55,11 @@ header { border-bottom: 1px solid var(--line); }
 }
 
 .hero h1 {
-  font-family: "Fraunces", Georgia, serif;
-  font-size: clamp(3.2rem, 8vw, 5.5rem);
-  line-height: 1;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(4rem, 10vw, 6.8rem);
+  font-weight: 400;
+  line-height: 1.05;
+  color: #000000;
   margin-bottom: 28px;
 }
 

@@ -1,0 +1,151 @@
+/* ---------- Base ---------- */
+:root {
+  --ink: #1c1c1c;
+  --muted: #5f5f5f;
+  --line: #e4e1dc;
+  --bg: #faf8f5;
+  --accent: #8a3b2e;
+  --max: 1040px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Inter", -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.65;
+  font-size: 17px;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+/* ---------- Header / navigation ---------- */
+header { border-bottom: 1px solid var(--line); }
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 0;
+}
+
+.logo {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.nav ul { list-style: none; display: flex; gap: 28px; }
+.nav ul a { color: var(--ink); font-weight: 500; font-size: 0.95rem; }
+.nav ul a.active,
+.nav ul a:hover { color: var(--accent); text-decoration: none; }
+
+/* ---------- Home hero ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 56px;
+  align-items: center;
+  padding: 80px 0;
+}
+
+.hero h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(3.2rem, 8vw, 5.5rem);
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 28px;
+}
+
+.hero p { color: var(--muted); margin-bottom: 16px; max-width: 34em; }
+
+.hero img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 11px 22px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  color: var(--ink);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+.button:hover { background: var(--ink); color: var(--bg); text-decoration: none; }
+
+/* ---------- Inner pages ---------- */
+.page { padding: 64px 0 80px; }
+
+.page h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(2.4rem, 5vw, 3.4rem);
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.page h2 {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 40px 0 14px;
+}
+
+.page h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin: 22px 0 8px;
+}
+
+.paper {
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+}
+.paper:last-child { border-bottom: 1px solid var(--line); }
+.paper h2 { margin: 0 0 6px; }
+.paper .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
+.paper p { max-width: 46em; }
+.paper .links { margin-top: 12px; display: flex; gap: 18px; font-weight: 500; }
+
+.courses { list-style: none; }
+.courses li { padding: 6px 0; }
+.courses .term { color: var(--muted); }
+
+/* ---------- Footer ---------- */
+footer {
+  border-top: 1px solid var(--line);
+  padding: 36px 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.social { display: flex; gap: 22px; flex-wrap: wrap; }
+.social a { color: var(--ink); font-weight: 500; }
+
+/* ---------- Phones ---------- */
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; padding: 48px 0; gap: 36px; }
+  .hero img { max-width: 360px; }
+  .nav { flex-direction: column; gap: 12px; }
+  .nav ul { gap: 20px; }
+}
